@@ -5,6 +5,9 @@ GraphQL::Model.query do
   ben :person, name: "Ben" do
     name
   end
+  joe :person, name: "Joe" do
+    name
+  end
 end
 ```
 
