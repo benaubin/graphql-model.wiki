@@ -22,6 +22,6 @@ A Ruby way to write GraphQL.
 
 ## ORM
 
-ActiveModel-style access to api resources.
+ActiveModel-style access to API resources.
 
 *coming soon*
