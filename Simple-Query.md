@@ -28,4 +28,4 @@ person {
 }
 ```
 
-What about [arguments]?
+What about [arguments](https://github.com/benaubin/graphql-model/wiki/Arguments)?
