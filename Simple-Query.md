@@ -17,7 +17,7 @@ GraphQL::Model.query do
 end
 ``` 
 
-=>
+Is equivalent to:
 
 ```graphql
 person {
@@ -27,3 +27,4 @@ person {
   }
 }
 ```
+
