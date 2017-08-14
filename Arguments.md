@@ -24,3 +24,5 @@ person(name: "Ben") {
   }
 }
 ```
+
+Ok. Makes sense. What about [aliases](https://github.com/benaubin/graphql-model/wiki/Aliases)?
