@@ -33,3 +33,5 @@ query PersonQuery {
   }
 }
 ```
+
+But although writing queries like this can be a great tool to organize them (using OOP), it's not what makes them so cool. [Variables](https://github.com/benaubin/graphql-model/wiki/Variables) do.
