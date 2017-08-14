@@ -1,4 +1,4 @@
-Aliases let you rename fields. It's especially useful when you want more value from a field.
+Aliases let you rename fields. It's especially useful when you want more then one value from a field.
 
 ```ruby
 GraphQL::Model.query do
