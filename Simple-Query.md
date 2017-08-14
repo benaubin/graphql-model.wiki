@@ -28,3 +28,4 @@ person {
 }
 ```
 
+What about [arguments]?
