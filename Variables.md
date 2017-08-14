@@ -50,6 +50,6 @@ query PersonQuery(name: $name){
 
 ```json
 {
-  name: "Ben"
+  "name": "Ben"
 }
 ```
