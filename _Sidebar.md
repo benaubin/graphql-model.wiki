@@ -2,7 +2,9 @@
 
 A gem by [benaubin](http://benaubin.com) to make using GraphQL in Ruby 100% more awesome. 
 
-### Getting Started Guide:
+------------
+
+## Getting Started Guide:
 
 **Basics**
 
