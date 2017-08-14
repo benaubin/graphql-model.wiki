@@ -4,5 +4,6 @@ A gem by [benaubin](http://benaubin.com) to make using GraphQL in Ruby 100% more
 
 ### Getting Started Guide:
 
-1. [Fields](https://github.com/benaubin/graphql-model/wiki/Simple_Quary)
+1. [Fields](https://github.com/benaubin/graphql-model/wiki/Fields)
 2. [Arguments](https://github.com/benaubin/graphql-model/wiki/Arguments)
+2. [Aliases](https://github.com/benaubin/graphql-model/wiki/Aliases)
