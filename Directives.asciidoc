@@ -20,6 +20,7 @@ class PersonQuery < GraphQL::Model::Query::Base
     end
   end
 end
+
 ```  
 
 is equivalent to:
