@@ -4,7 +4,9 @@ A gem by [benaubin](http://benaubin.com) to make using GraphQL in Ruby 100% more
 
 ------------
 
-## Getting Started:
+## DSL:
+
+A Ruby way to write GraphQL.
 
 **Basics**
 
@@ -18,3 +20,11 @@ A gem by [benaubin](http://benaubin.com) to make using GraphQL in Ruby 100% more
 5. [Queries](https://github.com/benaubin/graphql-model/wiki/Queries)
 6. [Variables](https://github.com/benaubin/graphql-model/wiki/Variables)
 7. [Directives](https://github.com/benaubin/graphql-model/wiki/Directives)
+
+------------
+
+## ORM
+
+ActiveModel-style access to api resources.
+
+*coming soon*
