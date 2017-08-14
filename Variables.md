@@ -8,7 +8,7 @@ To declare the type of a variable, declare its default as the name of the type. 
 
 > ### WATCH OUT
 > 
-> In some cases, `name` is a variable and a field. To resolve the ambiguity that occurs, use the method as `self.name`. Keep this in mind when you name variables or you may have unexpectedly missing fields.
+> In some cases, `name` is a variable and a field. To resolve the ambiguity that occurs, write the field as `self.name`. Keep this in mind when you name variables or you may have unexpectedly missing fields.
 
 ```ruby
 class PersonQuery < GraphQL::Model::Query::Base
