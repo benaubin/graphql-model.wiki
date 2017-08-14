@@ -23,3 +23,5 @@ is equivalent to:
   }
 }
 ```
+
+But what about [fragments](https://github.com/benaubin/graphql-model/wiki/Fragments)?
