@@ -1,0 +1,26 @@
+Arguments are what starts to make GraphQL so cool. We totally support them.
+
+
+```ruby
+require 'graphql/model'
+
+GraphQL::Model.query do
+  person(name: "Ben") do
+    id
+    github do
+      username
+    end
+  end
+end
+```
+
+is equivalent to
+
+```graphql
+person(name: "Ben") {
+  id
+  github {
+    username
+  }
+}
+```
