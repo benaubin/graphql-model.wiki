@@ -34,3 +34,5 @@ is equivalent to:
   }
 }
 ```
+
+But what about [Queries](https://github.com/benaubin/graphql-model/wiki/Queries)?
