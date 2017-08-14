@@ -4,7 +4,7 @@ A gem by [benaubin](http://benaubin.com) to make using GraphQL in Ruby 100% more
 
 ------------
 
-## Getting Started Guide:
+## Getting Started:
 
 **Basics**
 
