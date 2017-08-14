@@ -1,6 +1,8 @@
 Let's write a simple query. 
 
-graphql-model makes this very easy. Just install the gem and follow the instructions:
+graphql-model makes this very easy. Just install the gem and write few simple lines of code.
+
+Just `require 'graphql/model'` and write your query using the Ruby DSL. It works like you think.
 
 ```rb
 require 'graphql/model'
@@ -8,6 +10,9 @@ require 'graphql/model'
 GraphQL::Model.query do
   person do
     name
+    friends do
+      name
+    end
   end
 end
 ``` 
@@ -17,5 +22,8 @@ end
 ```graphql
 person {
   name
+  friends {
+    name
+  }
 }
 ```
