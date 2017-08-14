@@ -1,4 +1,4 @@
-Arguments are what starts to make GraphQL so cool. We totally support them.
+Arguments are what starts to make GraphQL so cool. They let you request and get what you want. We totally support them.
 
 
 ```ruby
