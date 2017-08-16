@@ -35,5 +35,6 @@ query PersonQuery ($name: String, $with_friends: Boolean){
     }
   }
 }
-
 ```
+
+Directives are definitely a cool use for variables, but a possibly cooler one is [mutations](https://github.com/benaubin/graphql-model/wiki/Mutations).
