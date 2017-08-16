@@ -1,0 +1,24 @@
+Mutations allow you modify data with special queries. It works just like a `Query`. Just extend from `Query::Mutation` instead of `Query::Base`
+
+```ruby
+class CreateStarship < GraphQL::Model::Query::Mutation
+  require_variable :starship
+  def query(starship: :StarshipInput)
+    super do
+      createStarship(starship: starship) do
+        id
+      end
+    end
+  end
+end
+```
+
+is equivalent to:
+
+```graphql
+mutation CreateStarship ($starship: StarshipInput!){
+  createStarship(starship: $starship) {
+    id
+  }
+}
+```
