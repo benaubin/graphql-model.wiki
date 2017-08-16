@@ -11,6 +11,7 @@ class CreateStarship < GraphQL::Model::Query::Mutation
     end
   end
 end
+CreateStarship.query(starship: {name: "The Ship"})
 ```
 
 is equivalent to:
@@ -20,5 +21,12 @@ mutation CreateStarship ($starship: StarshipInput!){
   createStarship(starship: $starship) {
     id
   }
+}
+```
+```ruby
+{
+    operationName: "CreateStarship",
+    query: "...",
+    variables: {starship: {name: "The Ship"}}
 }
 ```
