@@ -48,8 +48,12 @@ query PersonQuery(name: $name){
 }
 ```
 
-```json
+```ruby
 {
-  "name": "Ben"
+  operationName: "PersonQuery"
+  query: "...",
+  variables: { "name": "Ben" }
 }
 ```
+
+And variables can bee used for other cool stuff, like [Directives](https://github.com/benaubin/graphql-model/wiki/Directives)
