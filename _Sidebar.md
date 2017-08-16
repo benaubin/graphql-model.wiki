@@ -12,11 +12,11 @@ A Ruby way to write GraphQL.
 2. [Arguments](https://github.com/benaubin/graphql-model/wiki/Arguments)
 3. [Aliases](https://github.com/benaubin/graphql-model/wiki/Aliases)
 4. [Fragments](https://github.com/benaubin/graphql-model/wiki/Fragments)
-5. Inline Fragments *coming soon*
+5. [Inline Fragments](https://github.com/benaubin/graphql-model/wiki/Inline-Fragments)
 6. [Queries](https://github.com/benaubin/graphql-model/wiki/Queries)
 7. [Variables](https://github.com/benaubin/graphql-model/wiki/Variables)
 8. [Directives](https://github.com/benaubin/graphql-model/wiki/Directives)
-9. Mutations *coming soon*
+9. [Mutations](https://github.com/benaubin/graphql-model/wiki/Mutations)
 
 ------------
 
