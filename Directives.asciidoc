@@ -25,18 +25,15 @@ end
 is equivalent to:
 
 ```graphql
-class PersonQuery < GraphQL::Model::Query::Base
-  def query(name: :String, with_friends: :Boolean)
-    super do
-      person(name: name) do
-        id
-        self.name
-        friends _include(if: with_friends) do
-          id
-          self.name
-        end
-      end
-    end
-  end
-end
+query PersonQuery ($name: String, $with_friends: Boolean){
+  person(name: $name) {
+    id
+    name
+    friends @include(if: $with_friends) {
+      id
+      name
+    }
+  }
+}
+
 ```
