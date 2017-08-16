@@ -56,4 +56,4 @@ query PersonQuery(name: $name){
 }
 ```
 
-And variables can bee used for other cool stuff, like [Directives](https://github.com/benaubin/graphql-model/wiki/Directives)
+And variables can be used for other cool stuff, like [Directives](https://github.com/benaubin/graphql-model/wiki/Directives)
