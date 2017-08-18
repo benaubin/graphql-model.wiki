@@ -26,7 +26,7 @@ To solve this, we'll define a query using the [DSL] and specify a path to the AP
 
 We're using a demo located at <http://graphql-ruby-demo.herokuapp.com/>, so our queries will work on it.
 
-```
+```rb
 class Character < GraphQl::Model::Base
   attributes :name, :appears_in
 
