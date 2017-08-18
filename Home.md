@@ -12,6 +12,6 @@ A Ruby way to write GraphQL.
 
 ## ORM
 
-ActiveModel-style access to API resources.
+API resources available with ActiveModel classes.
 
-*coming soon*
+[Get Started](https://github.com/benaubin/graphql-model/wiki/models)
