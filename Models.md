@@ -22,12 +22,46 @@ end
 
 Now GraphQL::Model knows what your models look like, but it doesn't know where to get them or how.
 
-To solve this, we'll define a query using the [DSL]. We're using a demo located at <http://graphql-ruby-demo.herokuapp.com/>.
+To solve this, we'll define a query using the [DSL] and specify a path to the API.
+
+We're using a demo located at <http://graphql-ruby-demo.herokuapp.com/>, so our queries will work on it.
 
 ```
 class Character < GraphQl::Model::Base
   attributes :name, :appears_in
+
+  graphql_path "http://graphql-ruby-demo.herokuapp.com/queries"
+
+  define_query :hero do
+    # FYI, you're writing in an instance of a `Query::Base` class. Feel free to look at its documentation 
+    # for further info on writing queries
+    def query(episode: :Episode)
+      # There's a special helper method called fragment. It's preloaded with all of the fields needed to
+      #      query the attributes of your model. Using it also enables a few other features you'll learn about 
+      #      later on.
+      f = fragment
+      super do
+        hero(episode: episode) do
+          # Notice how you don't have to request the fields yourself.
+          _ f
+        end
+      end
+    end
+  end
 end
 ```
+
+Now, you can query the API:
+
+```ruby
+ $ Character.query_hero(episode: :EMPIRE)
+ > {
+     "hero" => Character<name: "Luke Skywalker", appears_in: ["NEWHOPE", "EMPIRE", "JEDI"]>
+   }
+```
+
+Notice how the fragments have been automatically converted to into instances of the `Character` class.
+
+Now, you've the basics of how to query for models. 
 
 [DSL]: https://github.com/benaubin/graphql-model/wiki/fields
