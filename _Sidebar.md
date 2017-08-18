@@ -24,4 +24,7 @@ A Ruby way to write GraphQL.
 
 ActiveModel-style access to API resources.
 
-*coming soon*
+1. [Models](https://github.com/benaubin/graphql-model/wiki/Models)
+2. Updates *coming soon*
+3. Relations *coming soon*
+4. Custom Field Types *coming soon*
