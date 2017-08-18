@@ -32,3 +32,7 @@ mutation CreateStarship ($starship: StarshipInput!){
 ```
 
 And boom 🎉! That's all you need to know to query and mutate data using the `GraphQL::Model` DSL. 
+
+Why not start using [models]?
+
+[models]: https://github.com/benaubin/graphql-model/wiki/Models
