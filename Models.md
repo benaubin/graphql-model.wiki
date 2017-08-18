@@ -62,6 +62,6 @@ Now, you can query the API:
 
 Notice how the fragments have been automatically converted to into instances of the `Character` class.
 
-Now, you've the basics of how to query for models. 
+Now, you've learned the basics of how to query for models. 
 
 [DSL]: https://github.com/benaubin/graphql-model/wiki/fields
